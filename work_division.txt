@@ -1,0 +1,42 @@
+MindTrack AI — Work Division & Workflow
+Work Division (3 Members)
+
+
+Kartkeya Shrivastava — Login & Security
+- Login and Signup forms
+- Puzzle Captcha (drag verification)
+- OTP verification system
+- Email/phone detection and masking
+- Overall authentication flow
+- Connects to Google Gemini AI
+
+
+Devvrat Arya — AI Session
+- Microphone input (voice capture)
+- Camera input (video capture)
+- Real-time AI conversation
+- Emotion analysis
+- Clinical summary after session
+- Start/Stop session management
+
+
+vidhi ujjwal — Dashboard & UI
+- Main dashboard after login
+- Video display and chat interface
+- Emotion indicators
+- Clinical report display
+- Charts and health trends
+- Navigation bar and layout
+- Responsive design
+
+
+Workflow
+1. User opens the application
+2. User signs up or logs in
+3. OTP verification is completed
+4. Dashboard is displayed
+5. User starts AI session
+6. AI interacts using voice and video
+7. Emotion analysis is performed
+8. Session ends
+9. Clinical summary/report is generated
